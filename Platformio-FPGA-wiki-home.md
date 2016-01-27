@@ -75,7 +75,7 @@ $ cd hello_world_fpga
 $ platformio init --board icestick
 ```
 
-img
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-init--board-icestick-fpga.png)
 
 $ platformio run
 $ platformio run --target upload
