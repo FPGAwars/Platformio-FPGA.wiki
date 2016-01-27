@@ -52,6 +52,13 @@ $ platformio platforms search fpga
 ```
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-fpga-search.png)
 
+## Install the platform lattice_ice40
+
+The new platform lattice_ice40 should be installed before being used:
+```
+$ platformio platforms install lattice_ice40
+```
+Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
 # Hello world example
 TODO
