@@ -15,7 +15,7 @@ But... in the meantime, the installation process is not straightforward. It is b
 TODO
 
 ## Install Platformio
-TODO
+Follow the instructions of the [Platform main site](http://platformio.org/#!/get-started)
 
 ## Install SCONS
 Platformio-FPGA uses scons. For installling it, just type:
