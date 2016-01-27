@@ -40,8 +40,7 @@ It installs some files in the platformio home user directory ($HOME/.platformio)
 ```
 $ platformio boards icestick
 ```
-
-TODO:imgs
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-icestick-board.png)
 
 # Hello world example
 TODO
