@@ -46,6 +46,13 @@ $ platformio boards icestick
 ```
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-icestick-board.png)
 
+* **The lattice_ice40 platform** can be checked with this:
+```
+$ platformio platforms search fpga
+```
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-fpga-search.png)
+
+
 # Hello world example
 TODO
 
