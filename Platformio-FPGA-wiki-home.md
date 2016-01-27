@@ -29,7 +29,7 @@ $ sudo apt-get install scons
 ```
 $ git clone https://github.com/bqlabs/Platformio-FPGA.git
 ```
-* Enter into the Platformio-FPGA folder and install it:
+* **Enter into the Platformio-FPGA folder and install it**:
 ```
 $ cd Platformio-FPGA
 $ scons install
