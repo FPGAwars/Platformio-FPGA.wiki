@@ -18,7 +18,19 @@ But... in the meantime, the installation process is not straightforward. It is b
 * Follow the instructions of the [icestorm project](http://www.clifford.at/icestorm/)
 
 ## Configure the USB connection
-TODO
+
+* Create the file: **/etc/udev/rules.d/80-icestick.rules** with the following content:
+```
+ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="0403",
+ ATTRS{idProduct}=="6010", OWNER="user", GROUP="dialout",
+ MODE="0777"
+```
+* Execute this command:
+
+```
+$ sudo udevadm control --reload-rules && sudo udevadm trigger 
+```
+In ubuntu you should reboot the machine
 
 ## Install Platformio
 Follow the instructions of the [Platformio main site](http://platformio.org/#!/get-started)
