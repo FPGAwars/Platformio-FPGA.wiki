@@ -157,6 +157,10 @@ $ platformio run --target upload
 ```
 ![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-upload-icestick-1.png)
 
+* All the leds are now on:
+
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-2.png)
+
 # Authors
 * Juan González (Obijuan)
 * Jesús Arroyo
