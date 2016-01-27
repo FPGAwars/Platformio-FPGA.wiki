@@ -74,8 +74,11 @@ $ cd hello_world_fpga
 ```
 $ platformio init --board icestick
 ```
-
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-init--board-icestick-fpga.png)
+
+The folder **libs** and **src** are created, as well as the **platformio.ini** file
+
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-fpga-hello-world.png)
 
 $ platformio run
 $ platformio run --target upload
