@@ -80,6 +80,39 @@ The folder **libs** and **src** are created, as well as the **platformio.ini** f
 
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-fpga-hello-world.png)
 
+* Enter into the **src folder** and create the **hello world verilog** program (leds.v):
+
+File **src/leds.v**:
+
+```
+//-- File: src/led.v
+module leds(output wire D1,
+            output wire D2,
+            output wire D3,
+            output wire D4,
+            output wire D5);
+
+//-- icestick Red leds
+assign D1 = 1'b1;
+assign D2 = 1'b1;
+assign D3 = 1'b1;
+assign D4 = 1'b1;
+
+//-- Green led
+assign D5 = 1;
+
+endmodule
+```
+* Add the **leds.pcf** file in the **src** directory:
+
+```
+set_io D1 99
+set_io D2 98
+set_io D3 97
+set_io D4 96
+set_io D5 95
+```
+
 $ platformio run
 $ platformio run --target upload
 
