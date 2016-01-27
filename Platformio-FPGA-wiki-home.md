@@ -18,7 +18,7 @@ TODO
 Follow the instructions of the [Platform main site](http://platformio.org/#!/get-started)
 
 ## Install SCONS
-Platformio-FPGA uses scons. For installling it, just type:
+Platformio-FPGA uses [scons](http://scons.org/). For installing it, just type:
 
 ```
 $ sudo apt-get install scons
