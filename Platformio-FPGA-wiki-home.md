@@ -61,7 +61,14 @@ $ platformio platforms install lattice_ice40
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
 # Hello world example
-TODO
+
+Let's create our **first hello world fpga project**
+
+* Create a directory named hello_world_fpga and cd into it:
+```
+$ mkdir hello_world_fpga
+$ cd hello_world_fpga
+```
 
 $ platformio init --board icestick
 $ platformio run
