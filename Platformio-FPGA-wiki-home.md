@@ -65,6 +65,7 @@ TODO
 
 $ platformio init --board icestick
 $ platformio run
+$ platformio run --target upload
 
 # Author
 
