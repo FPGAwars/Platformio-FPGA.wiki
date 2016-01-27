@@ -15,7 +15,7 @@ But... in the meantime, the installation process is not straightforward. It is b
 TODO
 
 ## Install Platformio
-Follow the instructions of the [Platform main site](http://platformio.org/#!/get-started)
+Follow the instructions of the [Platformio main site](http://platformio.org/#!/get-started)
 
 ## Install SCONS
 Platformio-FPGA uses [scons](http://scons.org/). For installing it, just type:
@@ -44,7 +44,9 @@ TODO
 # License
 
 # Links
-
+* [Icestorm project](http://www.clifford.at/icestorm/)
+* [Platformio main site](http://platformio.org/#!/get-started)
+* [Scons](http://scons.org/)
 
 
 
