@@ -36,12 +36,10 @@ $ scons install
 ```
 It installs some files in the platformio home user directory ($HOME/.platformio)
 
-* **The new installed boards can be checked** by running this command:
+* **The new installed icestick board can be checked** by running this command:
 ```
-$ platformio boards
+$ platformio boards icestick
 ```
-
-Currently only the Icestick board is supported. Scrolling down we should see it:
 
 TODO:imgs
 
