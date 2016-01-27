@@ -9,7 +9,7 @@ The goal of this project is to **integrate the FPGAs opensource development tool
 But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
 
 ## Install the FPGA opensource toolchain: icestorm
-TODO
+* Follow the instructions of the [icestorm project](http://www.clifford.at/icestorm/)
 
 ## Configure the USB connection
 TODO
