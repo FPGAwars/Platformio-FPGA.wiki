@@ -64,13 +64,19 @@ Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
 Let's create our **first hello world fpga project**
 
-* Create a directory named hello_world_fpga and cd into it:
+* Create a directory named **hello_world_fpga** and cd into it:
 ```
 $ mkdir hello_world_fpga
 $ cd hello_world_fpga
 ```
 
+* **Create a new project for the Icestick board**:
+```
 $ platformio init --board icestick
+```
+
+img
+
 $ platformio run
 $ platformio run --target upload
 
