@@ -133,11 +133,11 @@ $ platformio run
 ```
 These is a terminal with the initial messages generated:
 
-img
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-1.png)
 
 and these is the terminal once the process has finished:
 
-img
+![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-2.png)
 
 
 $ platformio run --target upload
