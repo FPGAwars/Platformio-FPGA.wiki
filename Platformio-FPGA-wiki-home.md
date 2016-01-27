@@ -139,6 +139,7 @@ and these is the terminal once the process has finished:
 
 ![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-2.png)
 
+* Finally, **let's upload the bitstream into the FPGA**:
 
 $ platformio run --target upload
 
