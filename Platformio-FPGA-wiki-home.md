@@ -113,7 +113,7 @@ set_io D4 96
 set_io D5 95
 ```
 
-This file associate each port name with an FPGA pin. Pins from 95 to 99 correspond to leds in the icestick board
+This file associate each **port name** with an **FPGA pin**. Pins from 95 to 99 correspond to leds in the icestick board
 
 $ platformio run
 $ platformio run --target upload
