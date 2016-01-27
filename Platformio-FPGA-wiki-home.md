@@ -114,10 +114,7 @@ set_io D5 95
 ```
 This file associate each **port name** with an **FPGA pin**. Pins from 95 to 99 correspond to leds in the icestick board
 
-The src folder should contain only these two files:
-
-src-+--- leds.v
-    +--- leds.pcf
+The src folder should contain only these two files: leds.v and leds.pcf
 
 * Move up to the **hello_world_fpga** directory:
 ```
