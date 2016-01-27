@@ -36,7 +36,7 @@ $ scons install
 ```
 It installs some files in the platformio home user directory ($HOME/.platformio)
 
-* The new installed boards can be checked by running this command:
+* **The new installed boards can be checked** by running this command:
 ```
 $ platformio boards
 ```
