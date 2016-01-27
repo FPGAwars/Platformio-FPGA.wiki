@@ -112,10 +112,34 @@ set_io D3 97
 set_io D4 96
 set_io D5 95
 ```
-
 This file associate each **port name** with an **FPGA pin**. Pins from 95 to 99 correspond to leds in the icestick board
 
+The src folder should contain only these two files:
+
+src-+--- leds.v
+    +--- leds.pcf
+
+* Move up to the **hello_world_fpga** directory:
+```
+cd ..
+```
+
+* Let's **synthesize** our design and **generate the bitstream**
+
+Execute the command:
+
+```
 $ platformio run
+```
+These is a terminal with the initial messages generated:
+
+img
+
+and these is the terminal once the process has finished:
+
+img
+
+
 $ platformio run --target upload
 
 # Author
