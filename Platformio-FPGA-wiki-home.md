@@ -141,9 +141,14 @@ and these is the terminal once the process has finished:
 
 * Finally, **let's upload the bitstream into the FPGA**:
 
+```
 $ platformio run --target upload
+```
+![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-upload-icestick-1.png)
 
-# Author
+# Authors
+* Juan González (Obijuan)
+* Jesús Arroyo
 
 # License
 
