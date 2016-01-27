@@ -17,8 +17,24 @@ TODO
 ## Install Platformio
 TODO
 
+## Install SCONS
+Platformio-FPGA uses scons. For installling it, just type:
+
+```
+$ sudo apt-get install scons
+```
+
 ## Install Platformio-FPGA
-TODO
+* **Clone the Platformio-FPGA repo**:
+```
+$ git clone https://github.com/bqlabs/Platformio-FPGA.git
+```
+* Enter into the Platformio-FPGA folder and install it:
+```
+$ cd Platformio-FPGA
+$ scons install
+```
+It installs some files in the platformio home user directory ($HOME/.platformio)
 
 # Hello world example
 TODO
