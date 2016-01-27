@@ -1,3 +1,5 @@
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-1.png)
+
 # Introduction
 
 The goal is to add **FPGAs** to the [PlatformIO](http://platformio.org) opensource ecosystem
