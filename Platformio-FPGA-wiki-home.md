@@ -131,11 +131,11 @@ Execute the command:
 ```
 $ platformio run
 ```
-These is a terminal with the initial messages generated:
+The initial messages generated are:
 
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-1.png)
 
-and these is the terminal once the process has finished:
+and this is the terminal once the process has finished:
 
 ![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-2.png)
 
