@@ -63,6 +63,8 @@ Now everything is ready for working with the Lattice ICE40 FPGAs!!
 # Hello world example
 TODO
 
+platformio init --board icestick
+
 # Author
 
 # License
