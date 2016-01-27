@@ -1,10 +1,14 @@
 # Introduction
 
-TODO
+The goal is to add **FPGAs** to the [PlatformIO](http://platformio.org) opensource ecosystem
+
+This is a **working repo** for testing and developing building scripts, boards and platforms definition. When they are ready, they will be pull-requested to the PlatformIO main project
+
+**ANY HELP IS WELCOME :-)**
 
 # Installation
 
-The goal of this project is to **integrate the FPGAs opensource development toolchains and boards into platformio** so that it will be very easy to install them
+The goal of this project is to **integrate the FPGAs opensource development toolchains and boards into platformio** so that it will be very easy to install them in the future
 
 But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
 
