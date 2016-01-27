@@ -70,7 +70,7 @@ $ mkdir hello_world_fpga
 $ cd hello_world_fpga
 ```
 
-* **Create a new project for the Icestick board**:
+* Create a **new project** for the **Icestick board**:
 ```
 $ platformio init --board icestick
 ```
