@@ -113,6 +113,11 @@ $ pio run --target upload
 It will build the project and then upload into the icestick board
 After some seconds you should see the 5-bits counter on the icestick leds
 
+* Install simulation tools: gtkwave, iverilog:
+```
+$ sudo apt-get install gtkwave iverilog
+```
+
 * Simulate the counter:
 ```
 $ pio run --target sim
