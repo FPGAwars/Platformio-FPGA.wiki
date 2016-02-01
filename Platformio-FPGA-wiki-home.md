@@ -122,8 +122,13 @@ $ sudo apt-get install gtkwave iverilog
 ```
 $ pio run --target sim
 ```
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_counter-1-pio-run-sim.png)
 
-# Hello world example
+The gtkwave window will be open showing counter signals:
+
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_counter-2-pio-run-sim-gtkwave.png)
+
+# Creating an example from scratch
 
 Let's create our **first hello world fpga project**
 
