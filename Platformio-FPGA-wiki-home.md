@@ -74,6 +74,25 @@ $ platformio platforms install lattice_ice40
 ```
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
+# Testing the examples
+
+## Example 1: Hello world: leds
+
+* Enter into the lattice_ice40/lattice_ic40_leds folder:
+```
+$ cd examples/lattice_ice40/lattice_ice40_leds/
+```
+
+* Build the example:
+```
+$ pio run
+```
+
+* Upload the bitstream into the icestick:
+```
+$ pio run --target upload
+```
+
 # Hello world example
 
 Let's create our **first hello world fpga project**
