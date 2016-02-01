@@ -214,7 +214,7 @@ $ platformio run --target upload
 # Notes on development
 
 For developers:
-[Notes on development]()
+[Notes on development](https://github.com/bqlabs/Platformio-FPGA/wiki/Notes-on-development)
 
 # Authors
 * Juan González (Obijuan)
