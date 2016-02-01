@@ -89,7 +89,7 @@ $ pio run
 ```
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-1-pio-run.png)
 
-* Upload the bitstream into the icestick:
+* **Upload the bitstream into the icestick**:
 ```
 $ pio run --target upload
 ```
@@ -100,6 +100,23 @@ $ pio run --target upload
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-2.png)
 
 ## Example 2: Counter
+
+* Enter into the directory **examples/lattice_ice40/lattice_ice40_counter**
+```
+$ cd examples/lattice_ice40/lattice_ice40_counter
+```
+
+* **Upload the bitstream directly**:
+```
+$ pio run --target upload
+```
+It will build the project and then upload into the icestick board
+After some seconds you should see the 5-bits counter on the icestick leds
+
+* Simulate the counter:
+```
+$ pio run --target sim
+```
 
 # Hello world example
 
