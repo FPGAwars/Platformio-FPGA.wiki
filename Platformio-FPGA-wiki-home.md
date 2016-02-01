@@ -78,7 +78,7 @@ Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
 ## Example 1: Hello world: leds
 
-* Enter into the lattice_ice40/lattice_ic40_leds folder:
+* Enter into the **examples/lattice_ice40/lattice_ic40_leds** folder:
 ```
 $ cd examples/lattice_ice40/lattice_ice40_leds/
 ```
