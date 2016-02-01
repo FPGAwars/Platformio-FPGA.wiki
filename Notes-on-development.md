@@ -10,6 +10,8 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * [toolchain-atmelavr-linux_i686-2.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-linux_i686-2.tar.gz/download)
 * [toolchain-atmelavr-darwin_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-darwin_x86_64-1.tar.gz/download)
 
+## Temporal
+
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
 * [Initial pull request](https://github.com/platformio/platformio/pull/482) (Not accepted)
 
