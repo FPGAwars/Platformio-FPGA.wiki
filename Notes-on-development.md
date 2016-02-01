@@ -2,6 +2,14 @@
 
 The prebuild packages for building the projects are stored in [This Sourceforge repo](http://sourceforge.net/projects/platformio-storage/files/packages/)
 
+## Package example: toolchaing-atmelavr
+The packages that are stored in the [the Sourceforge repo](http://sourceforge.net/projects/platformio-storage/files/packages/) for the different platforms are:
+* [toolchain-atmelavr-windows-3.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-windows-3.tar.gz/download)
+* [toolchain-atmelavr-linux_x86_64-4](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-linux_x86_64-4.tar.gz/download)
+* [toolchain-atmelavr-linux_armv6l-3](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-linux_armv6l-3.tar.gz/download)
+* [toolchain-atmelavr-linux_i686-2.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-linux_i686-2.tar.gz/download)
+* [toolchain-atmelavr-darwin_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-darwin_x86_64-1.tar.gz/download)
+
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
 * [Initial pull request](https://github.com/platformio/platformio/pull/482) (Not accepted)
 
