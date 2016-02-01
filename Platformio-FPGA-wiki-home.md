@@ -87,6 +87,7 @@ $ cd examples/lattice_ice40/lattice_ice40_leds/
 ```
 $ pio run
 ```
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-1-pio-run.png)
 
 * Upload the bitstream into the icestick:
 ```
