@@ -211,6 +211,11 @@ $ platformio run --target upload
 ```
 ![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-upload-icestick-1.png)
 
+# Notes on development
+
+For developers:
+[Notes on development]()
+
 # Authors
 * Juan González (Obijuan)
 * Jesús Arroyo
