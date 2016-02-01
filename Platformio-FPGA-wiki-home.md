@@ -93,6 +93,13 @@ $ pio run
 ```
 $ pio run --target upload
 ```
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-2-pio-run-upload.png)
+
+* All the leds are now on:
+
+![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-2.png)
+
+## Example 2: Counter
 
 # Hello world example
 
@@ -176,10 +183,6 @@ and this is the terminal once the process has finished:
 $ platformio run --target upload
 ```
 ![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-upload-icestick-1.png)
-
-* All the leds are now on:
-
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-2.png)
 
 # Authors
 * Juan González (Obijuan)
