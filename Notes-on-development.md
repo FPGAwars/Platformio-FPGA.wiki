@@ -1,6 +1,7 @@
 # Notes
 
-* [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
+* [ssue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
+* [Initial pull request](https://github.com/platformio/platformio/pull/482) (Not accepted)
 
 # Links:
 
