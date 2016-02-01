@@ -34,6 +34,8 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 ## Version 1
 
 * **Date**: 2016-Feb-01
+* Yosys 0.5+435
+* arachne-pnr 0.1+136+0
 
 # Links:
 
