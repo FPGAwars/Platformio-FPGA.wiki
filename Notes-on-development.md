@@ -29,6 +29,12 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
 * [Initial pull request](https://github.com/platformio/platformio/pull/482) (Not accepted)
 
+# Versions
+
+## Version 1
+
+* **Date**: 2016-Feb-01
+
 # Links:
 
 * [PlatformIO 3.0.0 Roadmap](https://github.com/platformio/platformio/issues/423)
