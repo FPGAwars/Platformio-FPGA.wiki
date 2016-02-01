@@ -10,6 +10,20 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * [toolchain-atmelavr-linux_i686-2.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-linux_i686-2.tar.gz/download)
 * [toolchain-atmelavr-darwin_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-atmelavr-darwin_x86_64-1.tar.gz/download)
 
+**The fields are**:
+* **Name**: toochain-atmelavr
+* **Platform**: linux_i686, linux_x86_64, linux_armv6l, darwin_x86_64, windows
+* **Version**: A number (1, 2, 3...)
+
+**The package name should have this structure**:
+```
+<name>-<platform>-<version>.tar.gz
+```
+## Toolchain-icestorm
+
+* **Package**: toochain-icestorm-linux_x86_64-1.tar.gz
+
+
 ## Temporal
 
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
