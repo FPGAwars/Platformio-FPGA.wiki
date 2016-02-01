@@ -1,5 +1,7 @@
 # Notes
 
+* [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
+
 # Links:
 
 * [Issue 479: platform.json manifest for development platform](https://github.com/platformio/platformio/issues/479)
