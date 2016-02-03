@@ -23,12 +23,6 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 
 * **Package**: toochain-icestorm-linux_x86_64-1.tar.gz
 
-
-## Temporal
-
-* [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
-* [Initial pull request](https://github.com/platformio/platformio/pull/482) (Not accepted)
-
 # Versions
 
 ## Version 1
@@ -38,7 +32,8 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * arachne-pnr 0.1+136+0
 
 # Links:
-
+* [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
+* [Initial pull request](https://github.com/platformio/platformio/pull/482) (Not accepted)
 * [PlatformIO 3.0.0 Roadmap](https://github.com/platformio/platformio/issues/423)
 * [Issue 479: platform.json manifest for development platform](https://github.com/platformio/platformio/issues/479)
 * [Package manifest file](http://api.platformio.org/packages/manifest)
