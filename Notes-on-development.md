@@ -43,5 +43,5 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * **2016/Feb/03**: The package [toochain-icestorm-linux_x86_64-1.tar.gz]() is uploaded into the official platformio servers ([Manifest]()) 
 
 * **2016/Jan/28**: 
-** The [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480) is place on platformio github
-** [Initial pull request](https://github.com/platformio/platformio/pull/482)
+    * The [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480) is place on platformio github
+    * [Initial pull request](https://github.com/platformio/platformio/pull/482)
