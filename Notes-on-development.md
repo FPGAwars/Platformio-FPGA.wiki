@@ -45,4 +45,4 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * [Package files](http://sourceforge.net/projects/platformio-storage/files/packages/)
 
 # News
-* 2016/Feb/03: The package [toochain-icestorm-linux_x86_64-1.tar.gz]() is uploaded into the official platformio servers ([Manifest]()) 
+* **2016/Feb/03**: The package [toochain-icestorm-linux_x86_64-1.tar.gz]() is uploaded into the official platformio servers ([Manifest]()) 
