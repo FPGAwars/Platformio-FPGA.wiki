@@ -43,3 +43,6 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * [Issue 479: platform.json manifest for development platform](https://github.com/platformio/platformio/issues/479)
 * [Package manifest file](http://api.platformio.org/packages/manifest)
 * [Package files](http://sourceforge.net/projects/platformio-storage/files/packages/)
+
+# News
+* 2016/Feb/03: The package [toochain-icestorm-linux_x86_64-1.tar.gz]() is uploaded into the official platformio servers ([Manifest]()) 
