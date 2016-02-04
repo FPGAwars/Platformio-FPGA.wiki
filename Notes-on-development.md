@@ -35,14 +35,30 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * arachne-pnr 0.1+136+0
 * Status: upload to PlatformIO Storage
 * Tests:
-    * * First test under Linux Ubuntu 15.10: the toolchain-icestorm is automatically installed!!!!  It works!!
+    * First test under Linux Ubuntu 15.10: the toolchain-icestorm is automatically installed!!!!  It works!!
     * But It did not work on Ubuntu 14.04 --> Yosys fail: Error message:
     ```
 symbol _ZTTNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE, version GLIBCXX_3.4.21 not defined in file libstdc++.so.6 with link time reference
     ```
 * **Solution**: It is necessary to compile it statically
 * **Dynamic libraries**:
-
+```
+$ ldd yosys
+	linux-vdso.so.1 =>  (0x00007ffd3ebdc000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f0529b82000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f052987a000)
+	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007f0529671000)
+	libreadline.so.6 => /lib/x86_64-linux-gnu/libreadline.so.6 (0x00007f052942b000)
+	libffi.so.6 => /usr/lib/x86_64-linux-gnu/libffi.so.6 (0x00007f0529223000)
+	libdl.so.2 => /lib/x86_64-linux-gnu/libdl.so.2 (0x00007f052901e000)
+	libtcl8.6.so => /usr/lib/x86_64-linux-gnu/libtcl8.6.so (0x00007f0528c6d000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f0528a56000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f052868b000)
+	/lib64/ld-linux-x86-64.so.2 (0x00005630cc9c7000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f052846d000)
+	libtinfo.so.5 => /lib/x86_64-linux-gnu/libtinfo.so.5 (0x00007f0528244000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f0528029000)
+```
 
 # Links:
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
