@@ -91,7 +91,20 @@ $ ldd icetime
 	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fb27c254000)
 	/lib64/ld-linux-x86-64.so.2 (0x000055e171f12000)
 ```
+### Version 2
 
+* Dynamic libraries:
+```
+$ ldd yosys
+	linux-vdso.so.1 =>  (0x00007ffeaf8f1000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fe45d9ba000)
+	librt.so.1 => /lib/x86_64-linux-gnu/librt.so.1 (0x00007fe45d7b2000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fe45d3e7000)
+	/lib64/ld-linux-x86-64.so.2 (0x000056103f644000)
+	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fe45d1c9000)
+
+
+```
 
 
 # Links:
