@@ -105,6 +105,8 @@ $ ldd arachne-pnr
 $ ldd iceprog
 	not a dynamic executable
 
+$ ldd icepack
+	not a dynamic executable
 ```
 
 
