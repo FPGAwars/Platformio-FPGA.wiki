@@ -19,11 +19,7 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 ```
 <name>-<platform>-<version>.tar.gz
 ```
-## Toolchain-icestorm
-
-* **Package**: toochain-icestorm-linux_x86_64-1.tar.gz
-
-# Versions
+# Versions: toolchain-icestorm
 
 ## Arch: x86_64
 
