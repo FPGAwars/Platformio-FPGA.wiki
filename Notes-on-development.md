@@ -25,11 +25,24 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 
 # Versions
 
-## Version 1
+## Arch: x86_64
 
+### Version 1
+
+* **Package**: [toochain-icestorm-linux_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-icestorm-linux_x86_64-1.tar.gz/download)
 * **Date**: 2016-Feb-01
 * Yosys 0.5+435
 * arachne-pnr 0.1+136+0
+* Status: upload to PlatformIO Storage
+* Tests:
+    * * First test under Linux Ubuntu 15.10: the toolchain-icestorm is automatically installed!!!!  It works!!
+    * But It did not work on Ubuntu 14.04 --> Yosys fail: Error message:
+    ```
+symbol _ZTTNSt7__cxx1118basic_stringstreamIcSt11char_traitsIcESaIcEEE, version GLIBCXX_3.4.21 not defined in file libstdc++.so.6 with link time reference
+    ```
+* **Solution**: It is necessary to compile it statically
+* **Dynamic libraries**:
+
 
 # Links:
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
@@ -40,9 +53,7 @@ The packages that are stored in the [the Sourceforge repo](http://sourceforge.ne
 * [Package files](http://sourceforge.net/projects/platformio-storage/files/packages/)
 
 # News
-* **2016/Feb/03**: 
-    * The package [toochain-icestorm-linux_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-icestorm-linux_x86_64-1.tar.gz/download) is uploaded into the [official PlatformIO Storage](http://sourceforge.net/projects/platformio-storage/files/packages/)
-    * First test under Linux: the toolchain-icestorm is automatically installed!!!!  It works!!
+* **2016/Feb/03**: The package [toochain-icestorm-linux_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-icestorm-linux_x86_64-1.tar.gz/download) is uploaded into the [official PlatformIO Storage](http://sourceforge.net/projects/platformio-storage/files/packages/)
 
 * **2016/Jan/28**:
     * [The Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480) is place on platformio github
