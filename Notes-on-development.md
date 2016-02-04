@@ -67,6 +67,14 @@ $ ldd arachne-pnr
 	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fd95abb7000)
 	/lib64/ld-linux-x86-64.so.2 (0x00005602ccd0e000)
 
+$ ldd icepack 
+	linux-vdso.so.1 =>  (0x00007ffd7df6c000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f6f49e9a000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f6f49b18000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f6f49900000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f6f49536000)
+	/lib64/ld-linux-x86-64.so.2 (0x000055701cccc000)
+
 $ ldd iceprog 
 	linux-vdso.so.1 =>  (0x00007ffdb277f000)
 	libftdi.so.1 => /usr/lib/x86_64-linux-gnu/libftdi.so.1 (0x00007f9d03a87000)
@@ -74,6 +82,14 @@ $ ldd iceprog
 	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f9d033b4000)
 	libusb-0.1.so.4 => /lib/x86_64-linux-gnu/libusb-0.1.so.4 (0x00007f9d031ab000)
 	/lib64/ld-linux-x86-64.so.2 (0x000055f36bcae000)
+
+$ ldd icetime 
+	linux-vdso.so.1 =>  (0x00007fff0bdf6000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fb27cbb8000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fb27c836000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fb27c61e000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fb27c254000)
+	/lib64/ld-linux-x86-64.so.2 (0x000055e171f12000)
 ```
 
 
