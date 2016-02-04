@@ -14,9 +14,6 @@ One goal of this project is to **integrate the FPGAs opensource development tool
 
 But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
 
-## Install the FPGA opensource toolchain: icestorm
-* Follow the instructions of the [icestorm project](http://www.clifford.at/icestorm/)
-
 ## Configure the USB connection
 
 * Create the file: **/etc/udev/rules.d/80-icestick.rules** with the following content:
@@ -194,7 +191,7 @@ cd ..
 Execute the command:
 
 ```
-$ platformio run
+$ pio run
 ```
 The initial messages generated are:
 
@@ -207,7 +204,7 @@ and this is the terminal once the process has finished:
 * Finally, **let's upload the bitstream into the FPGA**:
 
 ```
-$ platformio run --target upload
+$ pio run --target upload
 ```
 ![](https://github.com/Obijuan/Platformio-FPGA/raw/master/doc/images/platformio-run-upload-icestick-1.png)
 
@@ -215,6 +212,13 @@ $ platformio run --target upload
 
 For developers:
 [Notes on development](https://github.com/bqlabs/Platformio-FPGA/wiki/Notes-on-development)
+
+# OLD instruction parts
+
+## Install the FPGA opensource toolchain: icestorm
+* Follow the instructions of the [icestorm project](http://www.clifford.at/icestorm/)
+
+**This step is no longer needed**. The Linux package toolchain-icestorm is downloaded automatically the first time the command pio run is executed
 
 # Authors
 * Juan González (Obijuan)
