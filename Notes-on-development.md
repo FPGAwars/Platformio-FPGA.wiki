@@ -103,6 +103,8 @@ $ ldd yosys
 	/lib64/ld-linux-x86-64.so.2 (0x000056103f644000)
 	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007fe45d1c9000)
 
+$ ldd iceprog
+	not a dynamic executable
 
 ```
 
