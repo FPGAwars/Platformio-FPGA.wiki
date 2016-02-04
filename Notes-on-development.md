@@ -121,6 +121,8 @@ $ ldd icetime
 * [Package files](http://sourceforge.net/projects/platformio-storage/files/packages/)
 
 # News
+* **2016/Feb/04**: New toolchain-icestorm-linux_x86_64-2.tar.gz package. Almost all the tools have been compiled with static libraries. It should work on more systems. Uploaded the packages to github and given the link in the [lattice_ice40 issue](https://github.com/platformio/platformio/issues/480)
+
 * **2016/Feb/03**: The package [toochain-icestorm-linux_x86_64-1.tar.gz](http://sourceforge.net/projects/platformio-storage/files/packages/toolchain-icestorm-linux_x86_64-1.tar.gz/download) is uploaded into the [official PlatformIO Storage](http://sourceforge.net/projects/platformio-storage/files/packages/)
 
 * **2016/Jan/28**:
