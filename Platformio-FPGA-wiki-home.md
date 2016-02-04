@@ -67,8 +67,10 @@ $ platformio platforms search fpga
 
 The new platform lattice_ice40 should be installed before being used:
 ```
-$ platformio platforms install lattice_ice40
+$ pio platforms install lattice_ice40
 ```
+
+
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
 # Testing the examples
@@ -137,7 +139,7 @@ $ cd hello_world_fpga
 
 * Create a **new project** for the **Icestick board**:
 ```
-$ platformio init --board icestick
+$ pio init --board icestick
 ```
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-init--board-icestick-fpga.png)
 
@@ -218,7 +220,7 @@ For developers:
 ## Install the FPGA opensource toolchain: icestorm
 * Follow the instructions of the [icestorm project](http://www.clifford.at/icestorm/)
 
-**This step is no longer needed**. The Linux package toolchain-icestorm is downloaded automatically the first time the command pio run is executed
+**This step is no longer needed**. The Linux package toolchain-icestorm is installed with the command: **pio platforms install lattice_ice40**
 
 # Authors
 * Juan González (Obijuan)
