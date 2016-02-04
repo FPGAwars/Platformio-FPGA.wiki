@@ -65,11 +65,11 @@ $ platformio platforms search fpga
 
 ## Install the platform lattice_ice40
 
-The new platform lattice_ice40 should be installed before being used:
+The new platform **lattice_ice40** should be installed before being used:
 ```
 $ pio platforms install lattice_ice40
 ```
-When this commands is executed, the package toolchain-icestorm is downloaded and installed
+When this commands is executed, the package **toolchain-icestorm** is downloaded and installed
 
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/pio-platforms-install-lattice_ice40-1.png)
 
