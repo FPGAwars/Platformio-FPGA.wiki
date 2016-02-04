@@ -107,8 +107,10 @@ $ ldd iceprog
 
 $ ldd icepack
 	not a dynamic executable
-```
 
+$ ldd icetime
+	not a dynamic executable
+```
 
 # Links:
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
