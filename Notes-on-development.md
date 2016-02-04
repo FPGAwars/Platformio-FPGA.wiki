@@ -58,7 +58,17 @@ $ ldd yosys
 	libpthread.so.0 => /lib/x86_64-linux-gnu/libpthread.so.0 (0x00007f052846d000)
 	libtinfo.so.5 => /lib/x86_64-linux-gnu/libtinfo.so.5 (0x00007f0528244000)
 	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f0528029000)
+
+$ ldd iceprog 
+	linux-vdso.so.1 =>  (0x00007ffdb277f000)
+	libftdi.so.1 => /usr/lib/x86_64-linux-gnu/libftdi.so.1 (0x00007f9d03a87000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007f9d0377f000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007f9d033b4000)
+	libusb-0.1.so.4 => /lib/x86_64-linux-gnu/libusb-0.1.so.4 (0x00007f9d031ab000)
+	/lib64/ld-linux-x86-64.so.2 (0x000055f36bcae000)
 ```
+
+
 
 # Links:
 * [Issue 480: Adding support for Lattice ice40 FPGAs](https://github.com/platformio/platformio/issues/480)
