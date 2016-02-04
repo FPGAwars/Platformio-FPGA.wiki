@@ -59,6 +59,14 @@ $ ldd yosys
 	libtinfo.so.5 => /lib/x86_64-linux-gnu/libtinfo.so.5 (0x00007f0528244000)
 	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x00007f0528029000)
 
+$ ldd arachne-pnr 
+	linux-vdso.so.1 =>  (0x00007ffc3cfb1000)
+	libstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007fd95b4a1000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x00007fd95b199000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007fd95af81000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x00007fd95abb7000)
+	/lib64/ld-linux-x86-64.so.2 (0x00005602ccd0e000)
+
 $ ldd iceprog 
 	linux-vdso.so.1 =>  (0x00007ffdb277f000)
 	libftdi.so.1 => /usr/lib/x86_64-linux-gnu/libftdi.so.1 (0x00007f9d03a87000)
