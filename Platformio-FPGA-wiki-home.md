@@ -15,7 +15,9 @@ One goal of this project is to **integrate the FPGAs opensource development tool
 But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
 
 ## Install APIO
-TODO
+Follow the instructions of the [Apio github project](https://github.com/bqlabs/apio)
+
+Apio is a tool for easily installing and testing the fpga tools while they are integrated into platformio. **The fpga integration in platformio is taken longer than expected** due to the long delay responses to our issues and pull request. So, in the meanwhile, we have developed apio
 
 ## Install Platformio
 Follow the instructions of the [Platformio main site](http://platformio.org/#!/get-started)
@@ -62,6 +64,8 @@ When this commands is executed, the package **toolchain-icestorm** is downloaded
 ![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/pio-platforms-install-lattice_ice40-1.png)
 
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
+
+**NOTE for Linux-32 bits users**: If you get the following error message: "**Error: The package 'toolchain-icestorm' is not available for your system 'linux_i686'**", you are running platformio in an 32-bits linux system. [You can find here a workaround](https://github.com/bqlabs/Platformio-FPGA/issues/43)
 
 # Testing the examples
 
