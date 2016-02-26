@@ -14,20 +14,8 @@ One goal of this project is to **integrate the FPGAs opensource development tool
 
 But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
 
-## Configure the USB connection
-
-* Create the file: **/etc/udev/rules.d/80-icestick.rules** with the following content:
-```
-ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="0403",
- ATTRS{idProduct}=="6010", OWNER="user", GROUP="dialout",
- MODE="0777"
-```
-* Execute this command:
-
-```
-$ sudo udevadm control --reload-rules && sudo udevadm trigger 
-```
-In ubuntu you should reboot the machine
+## Install APIO
+TODO
 
 ## Install Platformio
 Follow the instructions of the [Platformio main site](http://platformio.org/#!/get-started)
@@ -223,6 +211,23 @@ For developers:
 * Follow the instructions of the [icestorm project](http://www.clifford.at/icestorm/)
 
 **This step is no longer needed**. The Linux package toolchain-icestorm is installed with the command: **pio platforms install lattice_ice40**
+
+## Configure the USB connection
+
+* Create the file: **/etc/udev/rules.d/80-icestick.rules** with the following content:
+```
+ACTION=="add", SUBSYSTEM=="usb", ATTRS{idVendor}=="0403",
+ ATTRS{idProduct}=="6010", OWNER="user", GROUP="dialout",
+ MODE="0777"
+```
+* Execute this command:
+
+```
+$ sudo udevadm control --reload-rules && sudo udevadm trigger 
+```
+In ubuntu you should reboot the machine
+
+**This step is no longer needed**. The USB configuration is performed by the apio tool (apio install)
 
 # Authors
 * Juan González (Obijuan)
