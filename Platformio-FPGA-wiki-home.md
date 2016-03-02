@@ -65,8 +65,6 @@ When this commands is executed, the package **toolchain-icestorm** is downloaded
 
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
-**NOTE for Linux-32 bits users**: If you get the following error message: "**Error: The package 'toolchain-icestorm' is not available for your system 'linux_i686'**", you are running platformio in an 32-bits linux system. [You can find here a workaround](https://github.com/bqlabs/Platformio-FPGA/issues/43)
-
 # Testing the examples
 
 ## Example 1: Hello world: leds
