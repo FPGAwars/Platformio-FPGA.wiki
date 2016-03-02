@@ -123,6 +123,8 @@ $ ldd icetime
 
 # News
 
+* **2016/March/2**: Valeros (from platformio team) has uploaded the toolchain-icestorm package or Linux-32 bits. The ile is located here: [toolchain-icestorm-linux_i686-7.tar.gz](https://dl.bintray.com/platformio/dl-packages/:toolchain-icestorm-linux_i686-7.tar.gz)
+
 * **2016/Feb/22**: Ivan Kravets, from platformio, added a new comment to the [Issue 480](https://github.com/platformio/platformio/issues/480) (At last!). We point them to the latest toolchain-icestorm release: [toolchain-icestorm-x86_64-5.tar.gz](toolchain-icestorm-x86_64-5.tar.gz). Let's keep our finger crossed while waiting for the toolchain updated :-)
 
 * **2016/Feb/09**: The packaging systems has been move to a this new project in github: [toolchain-icestorm](https://github.com/bqlabs/toolchain-icestorm). Now the releases are created automatically from travis (initially only for x86_64 archs)
