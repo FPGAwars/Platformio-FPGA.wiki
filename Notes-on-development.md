@@ -122,6 +122,7 @@ $ ldd icetime
 * [Binary packages](https://dl.bintray.com/platformio/dl-packages/)
 
 # News
+* **2016/March/20**: IvanKravets comments in [this issue](https://github.com/platformio/platformio/issues/480) that they will include the platformio-FPGA pull-request into platformio 2.9.0 :-)
 
 * **2016/March/2**: Valeros (from platformio team) has uploaded the toolchain-icestorm package or Linux-32 bits. The ile is located here: [toolchain-icestorm-linux_i686-7.tar.gz](https://dl.bintray.com/platformio/dl-packages/toolchain-icestorm-linux_i686-7.tar.gz)
 
