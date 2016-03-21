@@ -123,7 +123,9 @@ $ ldd icetime
 
 # News
 
-* **2016/March/21**: Plaformio-fpga tested in Windows / MAC. OK! Ready for the pull-request!
+* **2016/March/21**: 
+    * Plaformio-fpga tested in Windows / MAC. OK! 
+    * [Pull request emitted](https://github.com/platformio/platformio/pull/590)
 
 * **2016/March/20**: IvanKravets comments in [this issue](https://github.com/platformio/platformio/issues/480) that they will include the platformio-FPGA pull-request into platformio 2.9.0 :-)
 
