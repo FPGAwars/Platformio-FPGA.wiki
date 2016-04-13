@@ -133,7 +133,7 @@ $ ldd icetime
 
 * **2016/Feb/22**: Ivan Kravets, from platformio, added a new comment to the [Issue 480](https://github.com/platformio/platformio/issues/480) (At last!). We point them to the latest toolchain-icestorm release: [toolchain-icestorm-x86_64-5.tar.gz](toolchain-icestorm-x86_64-5.tar.gz). Let's keep our finger crossed while waiting for the toolchain updated :-)
 
-* **2016/Feb/09**: The packaging systems has been move to a this new project in github: [toolchain-icestorm](https://github.com/bqlabs/toolchain-icestorm). Now the releases are created automatically from travis (initially only for x86_64 archs)
+* **2016/Feb/09**: The packaging systems has been move to a this new project in github: [toolchain-icestorm](https://github.com/FPGAwars/toolchain-icestorm). Now the releases are created automatically from travis (initially only for x86_64 archs)
 
 * **2016/Feb/04**: New toolchain-icestorm-linux_x86_64-2.tar.gz package. Almost all the tools have been compiled with static libraries. It should work on more systems. Uploaded the packages to github and given the link in the [lattice_ice40 issue](https://github.com/platformio/platformio/issues/480)
 
