@@ -1,4 +1,4 @@
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-1.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/icestick-1.png)
 
 # Introduction
 
@@ -15,7 +15,7 @@ One goal of this project is to **integrate the FPGAs opensource development tool
 But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
 
 ## Install APIO
-Follow the instructions of the [Apio github project](https://github.com/bqlabs/apio)
+Follow the instructions of the [Apio github project](https://github.com/FPGAwars/apio)
 
 Apio is a tool for easily installing and testing the fpga tools while they are integrated into platformio. **The fpga integration in platformio is taken longer than expected** due to the long delay responses to our issues and pull request. So, in the meanwhile, we have developed apio
 
@@ -32,7 +32,7 @@ $ sudo apt-get install scons
 ## Install Platformio-FPGA
 * **Clone the Platformio-FPGA repo**:
 ```
-$ git clone https://github.com/bqlabs/Platformio-FPGA.git
+$ git clone https://github.com/FPGAwars/Platformio-FPGA.git
 ```
 * **Enter into the Platformio-FPGA folder and install it**:
 ```
@@ -45,13 +45,13 @@ It installs some files in the platformio home user directory ($HOME/.platformio)
 ```
 $ platformio boards icestick
 ```
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-icestick-board.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-icestick-board.png)
 
 * **The lattice_ice40 platform** can be checked with this:
 ```
 $ platformio platforms search fpga
 ```
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-fpga-search.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-fpga-search.png)
 
 ## Install the platform lattice_ice40
 
@@ -61,7 +61,7 @@ $ pio platforms install lattice_ice40
 ```
 When this commands is executed, the package **toolchain-icestorm** is downloaded and installed
 
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/pio-platforms-install-lattice_ice40-1.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/pio-platforms-install-lattice_ice40-1.png)
 
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
 
@@ -78,17 +78,17 @@ $ cd examples/lattice_ice40/lattice_ice40_leds/
 ```
 $ pio run
 ```
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-1-pio-run.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-1-pio-run.png)
 
 * **Upload the bitstream into the icestick**:
 ```
 $ pio run --target upload
 ```
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-2-pio-run-upload.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_leds-2-pio-run-upload.png)
 
 * All the leds are now on:
 
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/icestick-2.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/icestick-2.png)
 
 ## Example 2: Counter
 
@@ -113,11 +113,11 @@ $ sudo apt-get install gtkwave iverilog
 ```
 $ pio run --target sim
 ```
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_counter-1-pio-run-sim.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_counter-1-pio-run-sim.png)
 
 The gtkwave window will be open showing counter signals:
 
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_counter-2-pio-run-sim-gtkwave.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/lattice_ic40_example_counter-2-pio-run-sim-gtkwave.png)
 
 # Creating an example from scratch
 
@@ -133,11 +133,11 @@ $ cd hello_world_fpga
 ```
 $ pio init --board icestick
 ```
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-init--board-icestick-fpga.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-init--board-icestick-fpga.png)
 
 The folder **libs** and **src** are created, as well as the **platformio.ini** file
 
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-fpga-hello-world.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-fpga-hello-world.png)
 
 * Enter into the **src folder** and create the **hello world verilog** program (leds.v):
 
@@ -189,7 +189,7 @@ $ pio run
 ```
 The initial messages generated are:
 
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-1.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-run-icestick-1.png)
 
 and this is the terminal once the process has finished:
 
@@ -205,7 +205,7 @@ $ pio run --target upload
 # Notes on development
 
 For developers:
-[Notes on development](https://github.com/bqlabs/Platformio-FPGA/wiki/Notes-on-development)
+[Notes on development](https://github.com/FPGAwars/Platformio-FPGA/wiki/Notes-on-development)
 
 # OLD instruction parts
 
@@ -237,7 +237,7 @@ In ubuntu you should reboot the machine
 
 # License
 
-![](https://github.com/bqlabs/Platformio-FPGA/raw/master/doc/images/bq-logo-150px.png)
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/bq-logo-150px.png)
 
 Licensed under the permissive Apache 2.0 licence, the same than platformio
 
