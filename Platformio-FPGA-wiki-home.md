@@ -10,19 +10,19 @@ This is a **working repo** for testing and developing building scripts, boards a
 
 # Installation
 
-One goal of this project is to **integrate the FPGAs opensource development toolchains and boards into platformio** so that it will be very easy to install them in the future
+One goal of this project is to **integrate the FPGAs opensource development toolchains and boards into platformio** so that it will be very easy to install them in the future. According to the roadmap, the support will be integrated in platformio 2.9.0
 
-But... in the meantime, the installation process is not straightforward. It is being tested under **Ubuntu 15.10**. Any help for migrating it to other OS is welcome (Mac, Windows, arm...)
+But... in the meantime, here are the instructions for installing in earlier versions of platformio
 
-## Install APIO
+## Step 1: Install APIO
 Follow the instructions of the [Apio github project](https://github.com/FPGAwars/apio)
 
 Apio is a tool for easily installing and testing the fpga tools while they are integrated into platformio. **The fpga integration in platformio is taken longer than expected** due to the long delay responses to our issues and pull request. So, in the meanwhile, we have developed apio
 
-## Install Platformio
+## Step 2: Install Platformio
 Follow the instructions of the [Platformio main site](http://platformio.org/#!/get-started)
 
-## Install the platform lattice_ice40
+## Step 3: Install the platform lattice_ice40
 
 This **apio command** install the necessary files for giving support to FPGAs in platformio:
 
