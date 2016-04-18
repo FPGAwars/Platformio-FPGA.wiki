@@ -22,40 +22,16 @@ Apio is a tool for easily installing and testing the fpga tools while they are i
 ## Install Platformio
 Follow the instructions of the [Platformio main site](http://platformio.org/#!/get-started)
 
-## Install SCONS
-Platformio-FPGA uses [scons](http://scons.org/). For installing it, just type:
-
-```
-$ sudo apt-get install scons
-```
-
-## Install Platformio-FPGA
-* **Clone the Platformio-FPGA repo**:
-```
-$ git clone https://github.com/FPGAwars/Platformio-FPGA.git
-```
-* **Enter into the Platformio-FPGA folder and install it**:
-```
-$ cd Platformio-FPGA
-$ scons install
-```
-It installs some files in the platformio home user directory ($HOME/.platformio)
-
-* **The new installed icestick board can be checked** by running this command:
-```
-$ platformio boards icestick
-```
-![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-icestick-board.png)
-
-* **The lattice_ice40 platform** can be checked with this:
-```
-$ platformio platforms search fpga
-```
-![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-fpga-search.png)
-
 ## Install the platform lattice_ice40
 
-The new platform **lattice_ice40** should be installed before being used:
+This apio command install the necessary files for giving support to FPGAs in platformio:
+
+```
+$ apio install pio-fpga
+```
+
+Now execute this platformio command for completing the installation
+
 ```
 $ pio platforms install lattice_ice40
 ```
@@ -64,6 +40,20 @@ When this commands is executed, the package **toolchain-icestorm** is downloaded
 ![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/pio-platforms-install-lattice_ice40-1.png)
 
 Now everything is ready for working with the Lattice ICE40 FPGAs!!
+
+# Checking FPGA boards in platformio
+
+* **The new installed icestick board can be checked** by running this command:
+```
+$ pio boards icestick
+```
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-icestick-board.png)
+
+* **The lattice_ice40 platform** can be checked with this:
+```
+$ pio platforms search fpga
+```
+![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/platformio-fpga-search.png)
 
 # Testing the examples
 
