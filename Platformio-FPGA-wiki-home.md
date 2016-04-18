@@ -24,13 +24,13 @@ Follow the instructions of the [Platformio main site](http://platformio.org/#!/g
 
 ## Install the platform lattice_ice40
 
-This apio command install the necessary files for giving support to FPGAs in platformio:
+This **apio command** install the necessary files for giving support to FPGAs in platformio:
 
 ```
 $ apio install pio-fpga
 ```
 
-Now execute this platformio command for completing the installation
+Now execute this **platformio command** for completing the installation
 
 ```
 $ pio platforms install lattice_ice40
