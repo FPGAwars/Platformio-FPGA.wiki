@@ -99,6 +99,11 @@ After some seconds you should see the 5-bits counter on the icestick leds
 $ sudo apt-get install gtkwave iverilog
 ```
 
+NOTE: on mac
+```
+$ brew install /homebrew/gui/gtkwave icarus-verilog
+```
+
 * Simulate the counter:
 ```
 $ pio run --target sim
