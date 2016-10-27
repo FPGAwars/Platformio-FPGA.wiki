@@ -1,5 +1,11 @@
 ![](https://github.com/FPGAwars/Platformio-FPGA/raw/master/doc/images/icestick-1.png)
 
+# DEPRECATED
+
+### **FPGAs** support in PlatformIO continues in this repository:
+
+### https://github.com/platformio/platform-lattice_ice40
+
 # Introduction
 
 The goal is to add **FPGAs** to the [PlatformIO](http://platformio.org) opensource ecosystem
